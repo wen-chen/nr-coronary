@@ -125,7 +125,7 @@ for i,g in enumerate(gl):
         axd.plot([i+off-0.11,i+off+0.11],[np.median(v)]*2,color=col,lw=1.3,zorder=4)
 axd.set_xticks(range(len(gl))); axd.set_xticklabels(gl,fontsize=6.0)
 axd.set_ylabel('detected in SMC (%)',fontsize=6.4); axd.set_yscale('symlog',linthresh=1)
-axd.set_ylim(bottom=0)
+axd.set_ylim(0,70)
 axd.grid(color=GRID,lw=0.45,axis='y',zorder=0)
 axd.set_title('Donor-level detection by sex',fontsize=6.9,color=TXT2,pad=3,loc='left')
 axd.spines[['top','right']].set_visible(False); axd.tick_params(labelsize=6.0,length=2)

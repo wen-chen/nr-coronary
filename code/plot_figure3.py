@@ -24,7 +24,7 @@ def lab(x,y,s): fig.text(x,y,s,fontsize=9.3,fontweight='bold',color=TXT,va='top'
 # ---- a: UMAP
 axa=fig.add_axes([0.065,0.700,0.395,0.252])
 COL={'Mesenchymal':BLUE,'Macrophage':ORANGE,'Tcell':AQUA,'EC':YELLOW,'Unassigned':'#d9d9d9'}
-NAME={'Mesenchymal':'Mesenchymal\n(SMC lineage)','Macrophage':'Macrophage','Tcell':'T cell','EC':'Endothelial','Unassigned':'Unassigned'}
+NAME={'Mesenchymal':'Mesenchymal','Macrophage':'Macrophage','Tcell':'T cell','EC':'Endothelial','Unassigned':'Unassigned'}
 order=['Unassigned','Mesenchymal','Macrophage','Tcell','EC']
 rng=np.random.default_rng(0); sub=rng.permutation(len(labels))
 for t_ in order:
@@ -61,7 +61,7 @@ for k,(s_,t_) in enumerate([('all_marker','All mesenchymal nuclei,\nmarker-defin
     for i,m in enumerate(KEY):
         r=A.loc[m,'rho_'+s_]; ax.plot([0,abs(r)],[i,i],color=CF[m],lw=1.5,solid_capstyle='butt'); ax.plot(abs(r),i,'o',ms=4,color=CF[m],mec='white',mew=0.4)
         ax.text(abs(r)+0.013,i,f'{r:+.2f}'.replace('-',chr(8722)),fontsize=5.4,color=TXT2,va='center',zorder=6,path_effects=[pe.withStroke(linewidth=1.8,foreground='white')])
-    ax.text(q95+0.008,-1.05,'95th percentile',fontsize=5.5,color=TXT2,va='center'); ax.text(max(q50-0.004,0.074),-1.05,'median',fontsize=5.5,color=TXT2,va='center',ha='right')
+    ax.text(q95+0.008,-1.05,'95th percentile',fontsize=5.5,color=TXT2,va='center'); ax.text(max(q50-0.004,0.083),-1.05,'median',fontsize=5.5,color=TXT2,va='center',ha='right')
     ax.set_ylim(11.6,-1.6); ax.set_xlim(0,0.53); ax.set_yticks(range(12)); ax.set_yticklabels([nm[m] for m in KEY] if k==0 else [],fontsize=6.1)
     if k==0:
         for ti,m in zip(ax.get_yticklabels(),KEY): ti.set_color(CF[m])
@@ -97,7 +97,7 @@ lab(0.362,0.338,'e')
 
 # ---- f: comparison by sex, sample level
 axf=fig.add_axes([0.782,0.078,0.188,0.225])
-sk=['MA0113.4','MA0727.2','MA0007.4']
+sk=KEY[8:]
 res=[]
 for m in sk:
     i=mids.index(m); v=Zm[i]
@@ -111,7 +111,7 @@ for k,(name,F,M,ps) in enumerate(res):
         xx=k+off+rngj.uniform(-0.055,0.055,len(arr))
         axf.scatter(xx,arr,s=5.0,c=c,lw=0,alpha=0.75)
         axf.plot([k+off-0.115,k+off+0.115],[arr.mean()]*2,color=c,lw=1.6,solid_capstyle='butt')
-    axf.text(k,2.45,f'$P$={ps:.3f}',fontsize=5.6,ha='center',color=TXT)
+    axf.text(k,2.45,f'$P$={ps:.2f}',fontsize=5.1,ha='center',color=TXT)
 axf.axhline(0,color='#bbbbbb',lw=0.7,ls=(0,(3,3)))
 axf.set_xticks(range(len(res))); axf.set_xticklabels([r[0] for r in res],fontsize=6.0)
 axf.set_ylim(-2.45,2.85); axf.set_ylabel('Per-sample mean motif z',fontsize=6.6)

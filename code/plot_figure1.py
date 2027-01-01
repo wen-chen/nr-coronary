@@ -87,9 +87,9 @@ for i,row in enumerate(inv):
         ax.text(x,yy,val,fontsize=6.3,color=c,va='center',
                 fontweight='bold' if (row[7] and x==xs[1]) else 'normal')
 ax.plot([0.0,0.97],[0.215,0.215],color=GRID,lw=0.7)
-ax.text(0.015,0.145,'Orange = a steroid hormone receptor. Three of the six (ESR1, PGR, NR3C1) have an indexed vascular dataset; ESR2, AR and NR3C2 have none.',
+ax.text(0.015,0.145,'Orange = a steroid hormone receptor. Three of the six (ESR1, PGR, NR3C1) have an indexed vascular dataset; ESR2, AR, and NR3C2 have none.',
         fontsize=6.2,color=TXT,va='center')
-ax.text(0.015,0.058,'No human artery, no isolated vascular smooth muscle cells and no atherosclerotic plaque are represented.\nNR3C2 (mineralocorticoid receptor) has zero datasets in ReMap, for any human or mouse tissue.',
+ax.text(0.015,0.058,'No human artery, no isolated vascular smooth muscle cells, and no atherosclerotic plaque are represented.\nNR3C2 (mineralocorticoid receptor) has zero datasets in ReMap, for any human or mouse tissue.',
         fontsize=6.2,color=TXT,va='center',linespacing=1.6)
 plab('d',0.035,0.337)
 
