@@ -1,0 +1,6 @@
+geo_series,receptor,cell_or_tissue,species,year,samples,pmid,steroid_receptor
+GSE43786,PGR,HUVEC,human,2014,8,24485460,1
+GSE50144,PPARβ/δ,HUVEC,human,2014,22,24721177,0
+GSE52351,ESR1,aorta,mouse,2014,8,24992180,1
+GSE119091,NR3C1 (GR),lung endothelium,mouse,2020,6,32051336,1
+GSE128382,NR2F2,HUVEC,human,2020,58,32065070,0

@@ -1,0 +1,6 @@
+/data/raw/
+/work/
+/rerun/
+__pycache__/
+*.part
+/venv/

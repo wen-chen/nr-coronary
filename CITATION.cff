@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite the paper.
+title: "nr-coronary: nuclear-receptor motifs and smooth muscle cell state in human coronary artery"
+type: software
+license: MIT
+repository-code: https://github.com/wen-chen/nr-coronary
+authors:
+  - family-names: Chen
+    given-names: Wen
+    orcid: https://orcid.org/0000-0002-9522-4036
+  - family-names: Tuo
+    given-names: Qinhui
+    orcid: https://orcid.org/0000-0002-4157-6343
+preferred-citation:
+  type: article
+  title: Nuclear Receptor Motifs Are Not Prominent in Smooth Muscle State or Coronary Risk Variants in Human Coronary Chromatin
+  year: 2026
+  status: preprint
+  authors:
+    - family-names: Chen
+      given-names: Wen
+      orcid: https://orcid.org/0000-0002-9522-4036
+    - family-names: Tuo
+      given-names: Qinhui
+      orcid: https://orcid.org/0000-0002-4157-6343

@@ -1,0 +1,20 @@
+quantity,value
+HOMER motifs scored,332.0
+HOMER nuclear-receptor motifs,30.0
+"nuclear-receptor motifs in top 11, Pericyte",7.0
+"nuclear-receptor motifs in top 20, Endothelial",1.0
+"nuclear-receptor motifs in top 20, Fibroblast",0.0
+"nuclear-receptor motifs in top 20, Macrophage",0.0
+"nuclear-receptor motifs in top 20, Mast",0.0
+"nuclear-receptor motifs in top 20, Pericyte",9.0
+"nuclear-receptor motifs in top 20, Plasma",0.0
+"nuclear-receptor motifs in top 20, SMC",1.0
+"nuclear-receptor motifs in top 20, T/NK",0.0
+"nuclear-receptor motifs in top 20, Unknown",0.0
+target sets tested,100.0
+rank of AR target set,3.0
+rank of ESR1 target set,7.0
+"median set size, nuclear receptors",350.0
+"median set size, others",707.0
+"set size vs significance, Spearman rho",-0.025
+"set size vs significance, P",0.8

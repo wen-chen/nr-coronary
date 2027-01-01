@@ -1,0 +1,4 @@
+setting,nr_motifs,other_motifs,nr_median,other_median,other_95th_percentile,nr_at_or_above_95th,nr_clusters,other_clusters,nr_cluster_median,other_cluster_median,p_clusters
+all_marker,71,808,0.0671984,0.0983522,0.249751,0,40,379,0.0739914,0.0814936,0.184562
+smc_marker,71,808,0.0562543,0.088975,0.24825,0,40,379,0.0580149,0.0760656,0.15396
+smc_rna,71,808,0.0388676,0.0420055,0.190631,0,40,379,0.0384384,0.0397157,0.839532

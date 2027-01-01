@@ -1,0 +1,5 @@
+nuclei,test,n_genes,rho,within_median,same_sign,samples
+all mesenchymal,RNA genes higher in contractile SMC,100,-0.263601,-0.202692,38,41
+all mesenchymal,RNA genes higher in modulated SMC,100,0.113046,0.106478,38,41
+SMC and fibromyocyte,RNA genes higher in contractile SMC,100,-0.256636,-0.209348,37,38
+SMC and fibromyocyte,RNA genes higher in modulated SMC,100,0.110857,0.0452766,30,38

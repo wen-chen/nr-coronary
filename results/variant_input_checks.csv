@@ -1,0 +1,11 @@
+quantity,value
+caQTL lead variants,4013
+caQTL reference alleles that match hg38,4013
+CAD variant records,835
+unique CAD variants,585
+peaks with a CAD variant,346
+unique CAD variants with an allele that matches hg38,585
+independent CAD regions (500 kb),183
+CAD variants inside the coronary peak set,206
+common variants available for matching,90000
+smallest matching stratum,199

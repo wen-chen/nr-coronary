@@ -1,0 +1,49 @@
+nuclei,genes,sextile,mean_cp10k,relative
+all mesenchymal,contractile markers,1,47.4707,1.60304
+all mesenchymal,contractile markers,2,36.7565,1.24123
+all mesenchymal,contractile markers,3,28.4228,0.95981
+all mesenchymal,contractile markers,4,24.4389,0.825277
+all mesenchymal,contractile markers,5,21.6275,0.73034
+all mesenchymal,contractile markers,6,18.9604,0.640274
+all mesenchymal,fibromyocyte markers,1,12.3158,0.720445
+all mesenchymal,fibromyocyte markers,2,14.8525,0.868839
+all mesenchymal,fibromyocyte markers,3,15.3027,0.895171
+all mesenchymal,fibromyocyte markers,4,16.5837,0.970109
+all mesenchymal,fibromyocyte markers,5,19.1423,1.11978
+all mesenchymal,fibromyocyte markers,6,24.3708,1.42564
+all mesenchymal,RNA genes higher in contractile SMC,1,72.3711,1.19439
+all mesenchymal,RNA genes higher in contractile SMC,2,66.5312,1.09801
+all mesenchymal,RNA genes higher in contractile SMC,3,60.0237,0.990609
+all mesenchymal,RNA genes higher in contractile SMC,4,56.2738,0.928722
+all mesenchymal,RNA genes higher in contractile SMC,5,54.5157,0.899707
+all mesenchymal,RNA genes higher in contractile SMC,6,53.8402,0.888558
+all mesenchymal,RNA genes higher in modulated SMC,1,99.3061,0.942412
+all mesenchymal,RNA genes higher in modulated SMC,2,103.45,0.981736
+all mesenchymal,RNA genes higher in modulated SMC,3,105.639,1.00252
+all mesenchymal,RNA genes higher in modulated SMC,4,106.853,1.01403
+all mesenchymal,RNA genes higher in modulated SMC,5,108.01,1.02501
+all mesenchymal,RNA genes higher in modulated SMC,6,108.989,1.0343
+SMC and fibromyocyte,contractile markers,1,51.6634,1.49695
+SMC and fibromyocyte,contractile markers,2,42.2782,1.22502
+SMC and fibromyocyte,contractile markers,3,35.0985,1.01698
+SMC and fibromyocyte,contractile markers,4,28.8531,0.836021
+SMC and fibromyocyte,contractile markers,5,25.6171,0.742258
+SMC and fibromyocyte,contractile markers,6,23.5645,0.682783
+SMC and fibromyocyte,fibromyocyte markers,1,13.8644,0.725374
+SMC and fibromyocyte,fibromyocyte markers,2,16.7686,0.877319
+SMC and fibromyocyte,fibromyocyte markers,3,17.8262,0.932647
+SMC and fibromyocyte,fibromyocyte markers,4,18.4153,0.963469
+SMC and fibromyocyte,fibromyocyte markers,5,20.264,1.06019
+SMC and fibromyocyte,fibromyocyte markers,6,27.5419,1.44096
+SMC and fibromyocyte,RNA genes higher in contractile SMC,1,78.2272,1.15676
+SMC and fibromyocyte,RNA genes higher in contractile SMC,2,73.1439,1.08159
+SMC and fibromyocyte,RNA genes higher in contractile SMC,3,67.6881,1.00092
+SMC and fibromyocyte,RNA genes higher in contractile SMC,4,62.9523,0.930889
+SMC and fibromyocyte,RNA genes higher in contractile SMC,5,60.7217,0.897905
+SMC and fibromyocyte,RNA genes higher in contractile SMC,6,63.0231,0.931935
+SMC and fibromyocyte,RNA genes higher in modulated SMC,1,99.4107,0.932867
+SMC and fibromyocyte,RNA genes higher in modulated SMC,2,102.745,0.964159
+SMC and fibromyocyte,RNA genes higher in modulated SMC,3,108.625,1.01933
+SMC and fibromyocyte,RNA genes higher in modulated SMC,4,110.184,1.03396
+SMC and fibromyocyte,RNA genes higher in modulated SMC,5,111.025,1.04185
+SMC and fibromyocyte,RNA genes higher in modulated SMC,6,107.398,1.00782
